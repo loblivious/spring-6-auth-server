@@ -1,0 +1,13 @@
+package com.loblivious.spring6authserver;
+
+import org.springframework.boot.SpringApplication;
+import org.springframework.boot.autoconfigure.SpringBootApplication;
+
+@SpringBootApplication
+public class Spring6AuthServerApplication {
+
+  static void main(String[] args) {
+    SpringApplication.run(Spring6AuthServerApplication.class, args);
+  }
+
+}
